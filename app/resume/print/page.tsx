@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import {ResumePreview} from "@/app/components/resume-builder/ResumePreview";
+import ResumePreview from "@/app/components/resume-builder/ResumePreview";
 
 
 const fallbackData: ResumeData = {

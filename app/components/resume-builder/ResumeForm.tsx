@@ -64,7 +64,8 @@ export default function ResumeForm(props: ResumeFormProps) {
   };
 
   return (
-    <div className="max-h-[calc(100vh)] overflow-y-auto px-5 py-5 sm:px-6 sm:py-6 lg:px-7 lg:py-7">
+   <div className="h-full overflow-y-auto px-5 py-5 sm:px-6 sm:py-6 lg:px-7 lg:py-7">
+
       {/* Small header row inside card */}
       <div className="mb-6 flex items-center justify-between gap-3">
         <div>

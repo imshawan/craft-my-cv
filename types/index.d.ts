@@ -116,6 +116,16 @@ declare global {
     theme: ResumeTheme;
     layout: ResumeLayout;
   };
+
+  type PreviewProps = {
+    personal: PersonalInfo;
+    summary: string;
+    experience: ExperienceItem[];
+    education: EducationItem[];
+    skills: string[];
+    theme: ResumeTheme;
+    layout: ResumeLayout;
+  };
 }
 
 export {};
