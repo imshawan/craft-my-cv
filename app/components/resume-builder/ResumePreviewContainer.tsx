@@ -44,7 +44,6 @@ export default function ResumePreviewContainer({
     skills.join(", ").length;
 
   const estimatedPages = Math.max(1, Math.ceil(totalChars / 1800));
-  const themeClasses = getThemeClasses(theme);
 
   const openFullscreen = () => {
     setIsFullscreen(true);
@@ -157,7 +156,7 @@ export default function ResumePreviewContainer({
             <div className="relative mx-auto w-full max-w-[680px]">
               <div
                 id="resume-preview-page"
-                className={`relative aspect-[1/1.414] w-full overflow-hidden rounded-xl text-slate-900 shadow-[0_18px_45px_rgba(15,23,42,0.35)] ${themeClasses.pageBg} ${themeClasses.pageBorder}`}
+                className={`relative aspect-[1/1.414] w-full overflow-hidden rounded-xl text-slate-900 shadow-[0_18px_45px_rgba(15,23,42,0.35)]`}
               >
                 <ResumePreview
                   personal={personal}
@@ -254,7 +253,7 @@ export default function ResumePreviewContainer({
             }`}>
               <div className="relative mx-auto w-full max-w-[820px]">
                 <div
-                  className={`relative aspect-[1/1.414] w-full overflow-hidden rounded-xl text-slate-900 shadow-[0_18px_45px_rgba(15,23,42,0.35)] ${themeClasses.pageBg} ${themeClasses.pageBorder}`}
+                  className={`relative aspect-[1/1.414] w-full overflow-hidden rounded-xl text-slate-900 shadow-[0_18px_45px_rgba(15,23,42,0.35)]`}
                 >
                   <ResumePreview
                     personal={personal}

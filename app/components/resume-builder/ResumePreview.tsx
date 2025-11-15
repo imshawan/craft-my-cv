@@ -31,7 +31,7 @@ export default function ResumePreview({
 
   return (
     <div
-      className={`absolute inset-0 overflow-y-auto ${themeClasses.pagePadding} ${themeClasses.pageFontClass}`}
+      className={`absolute inset-0 overflow-y-auto ${themeClasses.pageBg} ${themeClasses.pageBorder} ${themeClasses.pagePadding} ${themeClasses.pageFontClass}`}
     >
       {/* Inner scroll: content never spills outside white box */}
       {/* Header */}
