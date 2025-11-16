@@ -1,0 +1,165 @@
+<svg width="720" height="220" viewBox="0 0 720 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    /* Base */
+    .cmc-icon-root {
+      cursor: pointer;
+    }
+
+    /* Draw-in stroke for outer rect */
+    .cmc-rect {
+      stroke-dasharray: 900;
+      stroke-dashoffset: 900;
+      animation: cmc-rect-draw 1s ease-out forwards;
+      transform-origin: 50% 50%;
+    }
+
+    /* Lines slide in with slight stagger */
+    .cmc-line-1,
+    .cmc-line-2,
+    .cmc-line-3 {
+      opacity: 0;
+      transform-origin: 0% 50%;
+    }
+
+    .cmc-line-1 {
+      animation: cmc-line-in 0.5s 0.25s ease-out forwards;
+    }
+    .cmc-line-2 {
+      animation: cmc-line-in 0.5s 0.4s ease-out forwards;
+    }
+    .cmc-line-3 {
+      animation: cmc-line-in 0.5s 0.55s ease-out forwards;
+    }
+
+    /* Corner dot pulse */
+    .cmc-dot {
+      transform-origin: 165px 55px;
+      animation: cmc-dot-pulse 1.6s 0.5s ease-in-out infinite;
+    }
+
+    /* Hover: subtle float + glow */
+    .cmc-icon-root:hover .cmc-rect,
+    .cmc-icon-root:focus .cmc-rect {
+      filter: drop-shadow(0 0 10px rgba(167, 139, 250, 0.7));
+    }
+
+    .cmc-icon-root:hover .cmc-group,
+    .cmc-icon-root:focus .cmc-group {
+      animation: cmc-float 3s ease-in-out infinite;
+    }
+
+    /* Keyframes */
+
+    @keyframes cmc-rect-draw {
+      0% {
+        stroke-dashoffset: 900;
+        transform: scale(0.96);
+        opacity: 0;
+      }
+      60% {
+        stroke-dashoffset: 150;
+        transform: scale(1.02);
+        opacity: 1;
+      }
+      100% {
+        stroke-dashoffset: 0;
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    @keyframes cmc-line-in {
+      0% {
+        opacity: 0;
+        transform: translateX(-18px) scaleX(0.8);
+      }
+      100% {
+        opacity: 1;
+        transform: translateX(0) scaleX(1);
+      }
+    }
+
+    @keyframes cmc-dot-pulse {
+      0% {
+        transform: scale(1);
+        opacity: 1;
+      }
+      40% {
+        transform: scale(1.18);
+        opacity: 1;
+      }
+      80% {
+        transform: scale(1);
+        opacity: 0.85;
+      }
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    @keyframes cmc-float {
+      0% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-4px);
+      }
+      100% {
+        transform: translateY(0);
+      }
+    }
+  </style>
+
+  <g class="cmc-icon-root" tabindex="0">
+    <!-- Outer rounded square -->
+    <rect
+      x="20"
+      y="20"
+      width="180"
+      height="180"
+      rx="26"
+      stroke="#A78BFA"
+      stroke-width="18"
+      class="cmc-rect"
+    />
+
+    <g class="cmc-group">
+      <!-- Lines -->
+      <path
+        d="M60 85h100"
+        stroke="#A78BFA"
+        stroke-width="16"
+        stroke-linecap="round"
+        class="cmc-line-1"
+      />
+      <path
+        d="M60 120h80"
+        stroke="#A78BFA"
+        stroke-width="16"
+        stroke-linecap="round"
+        class="cmc-line-2"
+      />
+      <path
+        d="M60 155h55"
+        stroke="#A78BFA"
+        stroke-width="16"
+        stroke-linecap="round"
+        class="cmc-line-3"
+      />
+
+      <!-- Corner dot -->
+      <circle
+        cx="165"
+        cy="55"
+        r="16"
+        fill="#A78BFA"
+        class="cmc-dot"
+      />
+    </g>
+  </g>
+  <!-- Wordmark -->
+  <text x="235" y="140" font-family="Inter, sans-serif" font-size="88" font-weight="600" fill="#E5E7EB">
+    CraftMyCV
+  </text>
+</svg>
