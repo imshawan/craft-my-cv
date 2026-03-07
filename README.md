@@ -70,7 +70,7 @@ CraftMyCV focuses on clean UI, smooth UX, and making resume creation fun **witho
 ## 📦 Installation
 
 ```bash
-git clone https://github.com/your-username/craftmycv.git
+git clone https://github.com/imshawan/craftmycv.git
 cd craftmycv
 npm install
 npm run dev
